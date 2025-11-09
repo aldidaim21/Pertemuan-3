@@ -1,0 +1,116 @@
+body {
+  margin: 0;
+  font-family: sans-serif;
+  color: gray;
+  background-color: rgb(203, 203, 203);
+}
+
+/* Navbar Section */
+.navbar {
+  background-color: #006eff;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+.navbar h1 {
+  margin: 0;
+  font-size: 25px;
+  text-transform: capitalize;
+  font-weight: bolder;
+}
+
+/* end navbar */
+
+/* container section */
+.container {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 10px;
+}
+
+/* card section */
+.card {
+  background-color: white;
+  border: #ddd;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.card-biodata {
+  text-align: center;
+  color: rgb(31, 30, 30);
+}
+
+.profil-pic {
+  width: 150px;
+  height: 150px;
+  border-radius: 20%;
+  border: 2px solid #006eff;
+}
+
+.paragraf-penting {
+  background-color: burlywood;
+  padding: 10px;
+  font-style: italic;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.card h2 {
+  color: burlywood;
+  border-bottom: 4px solid #f0f0f0;
+  margin-bottom: 25px;
+  font-size: 20px;
+}
+
+/* end card */
+
+/* list section */
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+/* end list */
+
+/* table section */
+table {
+  width: 100%;
+  margin-top: 15px;
+}
+
+th,
+td {
+  border: 2px solid #ddd;
+  padding: 12px;
+}
+
+/* end table section */
+
+/* link card */
+.card-link a {
+  background-color: #00c3ff;
+  color: white;
+  padding: 12px;
+  text-decoration: none;
+  border-radius: 15%;
+  margin-right: 10px;
+}
+
+.card-link {
+  text-align: center;
+}
+
+.card-link a:hover {
+  background-color: #037496;
+}
+
+.footer {
+  text-align: center;
+  padding: 10px;
+  background-color: #aaa;
+  margin-top: 40px;
+}
